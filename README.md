@@ -1,4 +1,4 @@
-![Baumgartner Tech](./baumgartner-tech-banner.png)
+![Baumgartner Tech](https://raw.githubusercontent.com/PauloBaumgartner/PauloBaumgartner/main/baumgartner-tech-banner.png?v=2)
 
 <div align="center">
   <h1>Paulo Baumgartner</h1>
