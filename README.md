@@ -3,12 +3,23 @@
 <div align="center">
   <h1>Paulo Baumgartner</h1>
   <p><strong>Desenvolvedor Web · Baumgartner Tech</strong></p>
-  <p>Desenvolvo sites e sistemas que ajudam empresas a receber clientes e organizar o trabalho da equipe.</p>
+  <p>Desenvolvo sites e painéis de gestão para postos de combustível, empresas de higienização e barbearias.</p>
+  <p>Da solicitação pelo celular ao registro do serviço, ajudo a equipe a acompanhar horários, recebimentos e estoque.</p>
   <a href="https://baumgartner-tech.netlify.app/"><img src="https://img.shields.io/badge/PORTF%C3%93LIO-1E3A5F?style=for-the-badge" alt="Portfólio"></a>
   <a href="https://www.instagram.com/baumgartnertech/"><img src="https://img.shields.io/badge/INSTAGRAM-C13584?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
+  <a href="mailto:paulobaumgartnerr@gmail.com"><img src="https://img.shields.io/badge/E--MAIL-176B5B?style=for-the-badge" alt="Enviar e-mail"></a>
 </div>
 
----
+## 🛠️ Tecnologias
+
+<p>
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5">
+  <img src="https://img.shields.io/badge/CSS3-2459A6?style=for-the-badge&logo=css&logoColor=white" alt="CSS3">
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js">
+  <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite">
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git">
+</p>
 
 ## 👨‍💻 Sobre mim
 
@@ -30,27 +41,15 @@ Sou Paulo Baumgartner. Desenvolvo a página que o cliente usa no celular e o pai
 - **Cadastro e estoque** com quantidade, custo de compra e preço de venda por produto.
 - **Painéis internos** com histórico de atendimentos e acesso por função.
 
-## 🛠️ Tecnologias
-
-<p>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5">
-  <img src="https://img.shields.io/badge/CSS3-2459A6?style=for-the-badge&logo=css&logoColor=white" alt="CSS3">
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js">
-  <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite">
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git">
-</p>
-
 ## 📌 Na prática · Posto Real Petro
 
 Desenvolvi um sistema que acompanha a troca de óleo da reserva ao registro do pagamento. Um cliente pode marcar um horário pelo celular. Se chegar direto ao posto, a equipe também pode registrar o atendimento, informar o óleo usado e lançar o custo e o valor recebido. A gestão consulta esses lançamentos no resumo mensal.
 
 ## 🤝 Vamos conversar sobre seu projeto?
 
-Me conte o que você quer melhorar na rotina da sua empresa. Posso mostrar uma demonstração e conversar sobre como adaptar o sistema para a sua equipe.
+Quer organizar os agendamentos, os orçamentos ou o registro dos serviços da sua empresa? Me conte como sua equipe trabalha hoje e o que você gostaria de melhorar.
 
-[Ver portfólio](https://baumgartner-tech.netlify.app/) · [Falar pelo Instagram](https://www.instagram.com/baumgartnertech/)
-
+[E-mail](mailto:paulobaumgartnerr@gmail.com) · [Instagram](https://www.instagram.com/baumgartnertech/) · [Portfólio](https://baumgartner-tech.netlify.app/)
 
 ## 🌐 Sites no ar
 
