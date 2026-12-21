@@ -1,3 +1,5 @@
+![Baumgartner Tech](./baumgartner-tech-banner.png)
+
 <div align="center">
   <h1>Paulo Baumgartner</h1>
   <p><strong>Desenvolvedor Web · Baumgartner Tech</strong></p>
