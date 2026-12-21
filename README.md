@@ -1,38 +1,50 @@
-<h1 align="center">Paulo Baumgartner</h1>
-
-<p align="center"><strong>Desenvolvedor Web · Baumgartner Tech</strong></p>
-<p align="center">Desenvolvo sites para apresentar seus serviços e sistemas para organizar os atendimentos da sua equipe.</p>
-
-<p align="center">
-  <a href="https://baumgartner-tech.netlify.app/"><img src="https://img.shields.io/badge/PORTF%C3%93LIO-0F2747?style=for-the-badge" alt="Portfólio"></a>
-  <a href="https://www.instagram.com/baumgartnertech/"><img src="https://img.shields.io/badge/INSTAGRAM-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
-</p>
+<div align="center">
+  <h1>Paulo Baumgartner</h1>
+  <p><strong>Desenvolvedor Web · Baumgartner Tech</strong></p>
+  <p>Desenvolvo sites e sistemas que ajudam empresas a receber clientes e organizar o trabalho da equipe.</p>
+  <a href="https://baumgartner-tech.netlify.app/"><img src="https://img.shields.io/badge/PORTF%C3%93LIO-1E3A5F?style=for-the-badge" alt="Portfólio"></a>
+  <a href="https://www.instagram.com/baumgartnertech/"><img src="https://img.shields.io/badge/INSTAGRAM-C13584?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
+</div>
 
 ---
 
-## Sobre mim
+## 👨‍💻 Sobre mim
 
-Sou Paulo Baumgartner, desenvolvedor web e responsável pela Baumgartner Tech. Trabalho da página que o cliente acessa pelo celular ao painel que a equipe usa para registrar serviços, acompanhar pagamentos e consultar o histórico de atendimentos.
+Sou Paulo Baumgartner. Desenvolvo a página que o cliente usa no celular e o painel que a equipe usa para acompanhar o trabalho. Antes de definir as telas, entendo como os pedidos chegam, quem cuida de cada etapa e o que o responsável precisa consultar no fim do dia.
 
-Meu trabalho começa pela rotina da empresa. Entendo como os pedidos chegam, quem registra o serviço e quais informações o responsável precisa consultar para definir o que o sistema deve fazer.
+## 🏢 Empresas que atendo
 
-## Como aplico isso na prática
+| Segmento | O que o cliente consegue fazer | O que a equipe consegue acompanhar |
+| --- | --- | --- |
+| ⛽ **Postos de gasolina** | Consultar horários e reservar a troca de óleo | Registrar serviços com ou sem reserva, consultar custos e recebimentos e controlar o estoque de óleos e filtros |
+| 🧼 **Empresas de higienização** | Conhecer os serviços e solicitar um orçamento com as informações necessárias | Organizar os pedidos e acompanhar o andamento dos atendimentos |
+| 💈 **Barbearias** | Consultar horários disponíveis e agendar pelo celular | Visualizar os agendamentos e organizar a agenda de atendimento |
 
-**Postos de combustível · Real Petro**  
-Desenvolvi um sistema em que o motorista consulta horários e solicita a troca de óleo pelo celular. A equipe pode registrar também os atendimentos feitos por ordem de chegada, acompanhar custos e recebimentos e cadastrar óleos e filtros no estoque.
+## ⚙️ O que desenvolvo dentro dos sistemas
 
-**Empresas de higienização · Sites e sistemas de atendimento**  
-Desenvolvo soluções para apresentar os serviços, facilitar pedidos de orçamento e acompanhar cada atendimento. A interface pode mostrar os tipos de higienização, orientar o cliente sobre o que informar no primeiro contato e organizar as solicitações para a equipe dar retorno.
+- **Agendamento online** com consulta de disponibilidade e seleção de horário pelo cliente.
+- **Registro de serviços** com dados do atendimento, produtos utilizados e forma de pagamento.
+- **Controle financeiro** com acompanhamento de custos e recebimentos por forma de pagamento.
+- **Cadastro e estoque** com quantidade, custo de compra e preço de venda por produto.
+- **Painéis internos** com histórico de atendimentos e acesso por função.
 
-## Tecnologias e áreas de atuação
+## 🛠️ Tecnologias
 
-| Área | O que desenvolvo |
-| --- | --- |
-| **Front-end** | Interfaces responsivas e formulários em HTML, CSS e JavaScript |
-| **Back-end** | APIs em Node.js, validação de dados e controle de acesso por função |
-| **Banco de dados** | SQLite e SQL para armazenar reservas, atendimentos e produtos |
-| **Gestão** | Fluxos de atendimento, acompanhamento de custos e recebimentos e controle de estoque |
+<p>
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5">
+  <img src="https://img.shields.io/badge/CSS3-2459A6?style=for-the-badge&logo=css&logoColor=white" alt="CSS3">
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js">
+  <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite">
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git">
+</p>
 
-## Vamos conversar sobre seu projeto?
+## 📌 Na prática · Posto Real Petro
 
-Se sua empresa precisa apresentar melhor os serviços ou organizar o atendimento, me conte como funciona a operação hoje. Posso mostrar uma demonstração e conversar sobre o que vale adaptar para a sua equipe. [Portfólio](https://baumgartner-tech.netlify.app/) · [Instagram profissional](https://www.instagram.com/baumgartnertech/)
+Desenvolvi um sistema que acompanha a troca de óleo da reserva ao registro do pagamento. Um cliente pode marcar um horário pelo celular. Se chegar direto ao posto, a equipe também pode registrar o atendimento, informar o óleo usado e lançar o custo e o valor recebido. A gestão consulta esses lançamentos no resumo mensal.
+
+## 🤝 Vamos conversar sobre seu projeto?
+
+Me conte o que você quer melhorar na rotina da sua empresa. Posso mostrar uma demonstração e conversar sobre como adaptar o sistema para a sua equipe.
+
+[Ver portfólio](https://baumgartner-tech.netlify.app/) · [Falar pelo Instagram](https://www.instagram.com/baumgartnertech/)
