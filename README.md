@@ -50,3 +50,12 @@ Desenvolvi um sistema que acompanha a troca de óleo da reserva ao registro do p
 Me conte o que você quer melhorar na rotina da sua empresa. Posso mostrar uma demonstração e conversar sobre como adaptar o sistema para a sua equipe.
 
 [Ver portfólio](https://baumgartner-tech.netlify.app/) · [Falar pelo Instagram](https://www.instagram.com/baumgartnertech/)
+
+
+## 🌐 Sites no ar
+
+| Site | O que você pode ver |
+| --- | --- |
+| [Posto Real Petro](https://posto-real-petro.equallight65.chatgpt.site) | Página pública de troca de óleo e consulta de horários. O site recebe reservas reais. |
+| [KSM Limpeza e Higienização](https://ksm-higienizacao-demo.equallight65.chatgpt.site) | Demonstração de um site de apresentação de serviços de higienização. |
+| [Demo de barbearia](https://barbearia-demonstracao-one.vercel.app/) | Demonstração do fluxo de agendamento pelo celular. |
